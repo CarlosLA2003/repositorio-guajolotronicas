@@ -1,0 +1,23 @@
+[Intro]
+{clip: clip_01_home_office_workspace.mp4, 0:00-0:08}
+{imagen: BUSCAR:silencio negativo, 0s-2s}
+
+Narrador: "¿Eres emprendedor? ¿Quieres alcanzar tus sueños?"
+
+{sfx: sfx_01_dramatic_impact_boom,_2s-.mp3}
+{clip: BUSCAR:mapa de negocios, 4s-6s}
+Narrador: " error número 1: no tener un plan claro. ¡Es como intentar navegar en la oscuridad sin brújula!"
+
+{sfx: sfx_02_whoosh_transition,_6s-8s.mp3}
+{clip: BUSCAR:reloj de arena, 8s-10s}
+Narrador: " error número 2: no gestionar el tiempo. ¡Puedes perder horas en proyectos que no dan frutos!"
+
+{sfx: sfx_03_suspense_sting,_10s-12s.mp3}
+{clip: BUSCAR:amigo hablando con emprendedor, 12s-14s}
+Narrador: " error número 3: no pedir ayuda. ¡Es como intentar hacer un milagro solo!"
+
+[Conclusión]
+{sfx: sfx_04_crowd_applause.mp3}
+{musica: musica_01_epic_cinematic_background.mp3}
+
+Narrador: "¡No te rindas! Aprende de tus errores y sigue adelante. ¡El éxito es solo un paso del camino!"

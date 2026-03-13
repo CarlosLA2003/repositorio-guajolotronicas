@@ -1,0 +1,11 @@
+# Ignorar carpetas con archivos generados (que es lo que pesa)
+temp/
+outputs/
+assets/
+
+# Ignorar audios y videos sueltos
+*.mp4
+*.mp3
+*.webm
+*.pyc
+__pycache__/

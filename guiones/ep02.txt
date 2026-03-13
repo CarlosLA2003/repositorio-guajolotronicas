@@ -1,0 +1,15 @@
+Bienvenidos a un nuevo episodio.
+
+{pausa: 1s}
+
+Hoy vamos a ver algo que los dejara sin palabras.
+
+{clip: fondo.mp4, 0:00-0:05}
+
+Exactamente, eso fue lo que paso.
+
+{sfx: risa}
+
+Y esto es solo el comienzo. Nos vemos en el proximo video.
+
+{musica: fondo_epico.mp3}

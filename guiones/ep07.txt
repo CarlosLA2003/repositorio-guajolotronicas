@@ -1,0 +1,31 @@
+{pausa: 2s}
+
+Vamos a empezar. ¿Alguna vez te has preguntado qué es lo que impide que los emprendedores alcancen el éxito? Bueno, hoy vamos a exponer tres errores comunes que cometes si no quieres quedar atrapado en el ciclo de la insolvencia.
+
+{clip: clip_01_error_de_planificación.mp4, 0:00-0:08}
+
+Los emprendedores tienen una mentalidad ganadora, pero ¿qué pasa cuando se enfrentan al primer obstáculo? La falta de planificación es un error común que puede llevar a la quiebra.
+
+{imagen: persona parada en frente de una pared con un gráfico de pérdida financiera}
+
+{pausa: 2s}
+
+Otro error que cometes si no quieres tener éxito es subestimar el riesgo. La falta de conocimiento del mercado y del competidor puede llevar a decisiones erróneas.
+
+{clip: clip_02_emprendedor_evaluando_una_cifr.mp4, 0:00-0:08}
+
+{imagen: gráfico con un punto rojo que indica pérdida de capital}
+
+{pausa: 2s}
+
+Y finalmente, la falta de adaptabilidad es un error que puede hacer que tus productos o servicios se queden obsoletos en el mercado.
+
+{clip: clip_03_emprendedor_mirando_un_teléfon.mp4, 0:00-0:08}
+
+{imagen: imagen de un reloj deteniendo su movimiento con una marca roja}
+
+{jornada de apoyo]
+
+No te dejes llevar por estos errores. Recuerda que el éxito es posible si estás dispuesto a aprender y crecer. ¡Hazlo hoy!
+
+{musica: musica_01_epic_motivational_background.mp3}

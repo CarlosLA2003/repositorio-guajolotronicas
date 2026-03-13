@@ -1,0 +1,31 @@
+Hoy te voy a revelar tres secretos del universo que nobody sabe.
+
+{pausa: 1s}
+
+Primer secreto, ¿cómo se formó la Tierra?
+
+{clip: clip_01_formation_of_the_Earth.mp4, 0:00-0:10}
+
+La teoría de la Tierra frágil es solo una parte de la historia. En realidad, nuestra planetaria fue moldeada por un gigantesco choque en el espacio.
+
+{sfx: impacto}
+
+Segundo secreto, ¿qué hay detrás del agujero negro?
+
+{clip: clip_02_black_hole_abyss.mp4, 0:00-0:10}
+
+El agujero negro es como un portal a otra dimensión. Si te acercas demasiado, ¡te atrapará con fuerza!
+
+{sfx: whoosh}
+
+Tercer secreto, ¿qué es lo que está haciendo la Vía Láctea?
+
+{clip: clip_03_Milky_Way_galaxy_rotation.mp4, 0:00-0:10}
+
+La Vía Láctea está girando a un ritmo de 220 kilómetros por segundo. Eso significa que si te quedaras en ella, ¡tardarías más de tres días en girar alrededor de una estrella!
+
+{sfx: risa}
+
+¿Eso es todo lo que sabemos sobre el universo? ¡Casi! Hay mucho más que descubrir.
+
+{musica: fondo_epico.mp3}

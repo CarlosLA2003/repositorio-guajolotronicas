@@ -1,0 +1,18 @@
+{clip: Astronaut floating in space, 0:00-0:08}
+En el vasto espacio, hay un secreto para el éxito. Un error que todos los emprendedores cometemos.
+
+Pausa dramática. {pausa: 2s}
+
+El primer error es . Se creen ideales sin estrategias reales. Pero la realidad nos golpea con fuerza. ¡Deberíamos haber visto eso venir!
+
+{imagen: Estatua de un hombre descalzo en el desierto, 3s}
+El segundo error es . Creemos que sabemos qué quieren ellos, pero en realidad, no lo sabemos. ¡Escúchame y aprende de mí!
+
+Pausa dramática. {pausa: 2s}
+
+Y el tercer error es . Queremos imitar a los demás para ganar popularidad, pero la autenticidad es lo único que puede llevarte al éxito.
+
+{clip: Un hombre escribiendo en un diario, 0:00-0:08}
+Entonces, ¿qué debemos hacer? Debemos aprender de nuestros errores y seguir adelante. ¡La clave del éxito no está en el error, sino en cómo lo aprendemos!
+
+{musica: Epic cinematic background music}
